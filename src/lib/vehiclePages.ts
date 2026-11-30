@@ -227,6 +227,7 @@ export const vehiclePages: VehiclePage[] = [
       },
     ],
     relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
       '9-seater-luxury-tempo-traveller-bangalore',
       'force-urbania-12-seater-maharaja-bangalore',
       'innova-crysta-rental-bangalore',
@@ -319,6 +320,7 @@ export const vehiclePages: VehiclePage[] = [
       },
     ],
     relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
       'tempo-traveller-rental-bangalore',
       '9-seater-luxury-tempo-traveller-bangalore',
       'force-urbania-12-seater-maharaja-bangalore',
@@ -333,6 +335,41 @@ export const vehiclePages: VehiclePage[] = [
         'Exclusive interior video walkthrough of the 17-Seater Force Tempo Traveller showing luxury Maharaja pushback seats, ceiling LED lighting, individual AC vents, and entertainment screen.',
       duration: 'PT37S',
     },
+  },
+  {
+    slug: 'force-urbania-rental-bangalore',
+    h1: 'Force Urbania Rental in Bangalore: 9, 12, 16 & 17 Seater',
+    title: 'Force Urbania Rental Bangalore: 9/12/16/17 Seater',
+    metaDescription:
+      'Force Urbania rental in Bangalore with driver: 9 seater ₹60/km, 12 seater Maharaja ₹45/km, 16 seater ₹38/km, 17 seater on request. Local and outstation.',
+    heroSubtitle:
+      'The full Force Urbania range with a chauffeur: 9, 12, 16 and 17 seater high-roof AC vans, for local hire and outstation trips from Bangalore.',
+    vehicleIds: ['force-urbania-9-seater', 'force-urbania-maharaja-12-seater', 'force-urbania-luxury-16-seater', 'force-urbania-17-seater'],
+    geoSummary: `Sushi Travels rents the Force Urbania in Bangalore in four sizes with a chauffeur: the 9 seater luxury at ₹${v('force-urbania-9-seater').ratePerKm}/km, the 12 seater Maharaja at ₹${v('force-urbania-maharaja-12-seater').ratePerKm}/km and the 16 seater at ₹${v('force-urbania-luxury-16-seater').ratePerKm}/km, each with a 300 km/day minimum and the same rate for local and outstation hire. The 17 seater is quoted per trip. Tolls, parking, permits and 5% GST are extra.`,
+    bodyParagraphs: [
+      'The Force Urbania is a high-roof, air-conditioned van with a car-like ride and room to stand inside the cabin. We rent it with a driver in four sizes, so a group of nine, twelve, sixteen or seventeen can travel together in one vehicle.',
+      'Choose by group size and comfort. The 9 seater luxury has recliner-style seats and the most room per person. The 12 seater Maharaja has captain-style pushback seats for mid-size groups. The 16 seater is the largest with a confirmed per-km rate, and the 17 seater is for groups that need one more seat and are quoted per trip.',
+      'Every model is billed on the same formula: billed km × per-km rate + driver bata × days, with at least 300 km billed per day. Fuel, insurance and routine maintenance are covered by us. Use the vehicle pages below for seats, photos and rates, or the route fare pages for ready-made Mysore, Coorg, Ooty and other trip costs.',
+      'Urbania rental is popular for family holidays, corporate offsites, wedding guest transport, pilgrimages and airport pickups. For tighter budgets, compare with a 12 or 17 seater Tempo Traveller, which has a lower per-km rate.',
+    ],
+    faqs: [
+      { question: 'How much does a Force Urbania rental cost in Bangalore?', answer: `The 9 seater luxury is ₹${v('force-urbania-9-seater').ratePerKm}/km, the 12 seater Maharaja ₹${v('force-urbania-maharaja-12-seater').ratePerKm}/km and the 16 seater ₹${v('force-urbania-luxury-16-seater').ratePerKm}/km, with a 300 km/day minimum and driver bata per day. The 17 seater is quoted per trip.` },
+      { question: 'How many seats does a Force Urbania have?', answer: 'We rent it as a 9 seater luxury, a 12 seater Maharaja, a 16 seater and a 17 seater.' },
+      { question: 'Is the Urbania better than a Tempo Traveller?', answer: 'The Urbania has a high roof, more headroom and a car-like ride, but a higher per-km rate. A Tempo Traveller costs less per km, so choose the Urbania when comfort matters most.' },
+      { question: 'Is the rate the same for local and outstation?', answer: 'Yes. Local rentals within Bangalore use the same per-km rate as outstation trips; call or WhatsApp us with your hours and route.' },
+      { question: 'What is not included in the Urbania rate?', answer: 'Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.' },
+      { question: 'Can I rent an Urbania for a wedding or airport pickup?', answer: 'Yes. Weddings, group airport transfers, corporate offsites and pilgrimages are common uses.' },
+      { question: 'How do I book a Force Urbania?', answer: 'Call or WhatsApp us with your date, pickup point, destination and group size, or use the booking page. We confirm the vehicle and the fare before the trip.' },
+    ],
+    relatedVehicleSlugs: [
+      'force-urbania-9-seater-bangalore',
+      'force-urbania-12-seater-maharaja-bangalore',
+      'force-urbania-16-seater-luxury-bangalore',
+      'force-urbania-17-seater-bangalore',
+    ],
+    relatedServiceSlugs: ['wedding-vehicle-rental-bangalore', 'corporate-transport-bangalore', 'outstation-cab-bangalore', 'bangalore-airport-taxi'],
+    relatedRouteSlugs: ['bangalore-to-mysore-cab', 'bangalore-to-coorg-cab', 'bangalore-to-ooty-cab', 'bangalore-to-hampi-cab'],
+    isHub: true,
   },
   {
     slug: 'force-urbania-9-seater-bangalore',
@@ -378,6 +415,7 @@ export const vehiclePages: VehiclePage[] = [
       },
     ],
     relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
       'force-urbania-12-seater-maharaja-bangalore',
       'force-urbania-16-seater-luxury-bangalore',
       '9-seater-luxury-tempo-traveller-bangalore',
@@ -388,7 +426,7 @@ export const vehiclePages: VehiclePage[] = [
   {
     slug: 'force-urbania-12-seater-maharaja-bangalore',
     h1: 'Urbania 12 Seater Maharaja Rental in Bangalore',
-    title: 'Urbania 12 Seater Maharaja Rental Bangalore',
+    title: 'Urbania 12 Seater Maharaja Bangalore @ ₹45/km',
     metaDescription:
       'Urbania 12 Seater Maharaja rental in Bangalore at ₹45/km, local or outstation. High-roof premium van for family & corporate groups.',
     heroSubtitle:
@@ -426,6 +464,7 @@ export const vehiclePages: VehiclePage[] = [
       },
     ],
     relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
       'force-urbania-9-seater-bangalore',
       'force-urbania-16-seater-luxury-bangalore',
       '9-seater-luxury-tempo-traveller-bangalore',
@@ -437,7 +476,7 @@ export const vehiclePages: VehiclePage[] = [
   {
     slug: 'force-urbania-16-seater-luxury-bangalore',
     h1: 'Force Urbania Luxury 16-Seater Rental in Bangalore',
-    title: 'Force Urbania 16-Seater Rental Bangalore',
+    title: 'Force Urbania 16-Seater Bangalore @ ₹38/km',
     metaDescription:
       'Force Urbania Luxury 16-Seater in Bangalore at ₹38/km, local or outstation. Premium van for weddings, big families & offsites.',
     heroSubtitle:
@@ -474,10 +513,55 @@ export const vehiclePages: VehiclePage[] = [
       },
     ],
     relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
       'force-urbania-9-seater-bangalore',
       'force-urbania-12-seater-maharaja-bangalore',
       '25-seater-mini-bus-rental-bangalore',
       'tempo-traveller-rental-bangalore',
+    ],
+    relatedServiceSlugs: ['wedding-vehicle-rental-bangalore', 'corporate-transport-bangalore', 'outstation-cab-bangalore'],
+    relatedRouteSlugs: ['bangalore-to-coorg-cab', 'bangalore-to-hampi-cab'],
+  },
+  {
+    slug: 'force-urbania-17-seater-bangalore',
+    h1: 'Force Urbania 17-Seater Rental in Bangalore',
+    title: 'Force Urbania 17-Seater Rental Bangalore',
+    metaDescription:
+      'Force Urbania 17-seater rental in Bangalore for large families, weddings and offsites. Price on request: call or WhatsApp for a quote for your route.',
+    heroSubtitle:
+      'The largest Urbania in our range: one air-conditioned van for 17 passengers. Priced per trip, so call or WhatsApp for a quote.',
+    vehicleIds: ['force-urbania-17-seater'],
+    geoSummary:
+      'Sushi Travels offers the Force Urbania 17-Seater in Bangalore for large family holidays, wedding transportation and corporate group travel. It does not have a fixed per-km rate yet, so each trip is quoted on route, duration and group size.',
+    bodyParagraphs: [
+      'When a 16-seater is one seat short, the Force Urbania 17-Seater keeps a larger group together in one air-conditioned van with a rear luggage hold, instead of splitting into two vehicles.',
+      'It suits wedding guest transportation, large joint-family holidays and corporate offsites. Because we quote this vehicle per trip, send us your pickup point, destination, dates and group size and we will confirm the price before you book.',
+      'For smaller groups, see the 9-seater, 12-seater Maharaja and 16-seater Urbania. For groups above 17, see our 25 Seater Mini Bus and 50-Seater Bus pages.',
+    ],
+    faqs: [
+      {
+        question: 'What is the price of the Force Urbania 17-seater?',
+        answer: 'It is quoted per trip based on route, duration and group size. Call or WhatsApp us with your trip details for a quote.',
+      },
+      {
+        question: 'How is the 17-seater Urbania different from the 17-seater Tempo Traveller?',
+        answer: 'They are different vehicles. The 17-seater Tempo Traveller has confirmed per-km rates on its own page, while the Urbania 17-seater is quoted per trip.',
+      },
+      {
+        question: 'Can I book it for outstation trips and weddings?',
+        answer: 'Yes. Large-group outstation holidays and wedding transportation are the main uses for this vehicle.',
+      },
+      {
+        question: 'Are tolls and parking included?',
+        answer: 'Tolls, parking, permits and state taxes are billed at actuals unless your quote says otherwise.',
+      },
+    ],
+    relatedVehicleSlugs: [
+      'force-urbania-rental-bangalore',
+      'force-urbania-16-seater-luxury-bangalore',
+      'force-urbania-12-seater-maharaja-bangalore',
+      '17-seater-tempo-traveller-bangalore',
+      '25-seater-mini-bus-rental-bangalore',
     ],
     relatedServiceSlugs: ['wedding-vehicle-rental-bangalore', 'corporate-transport-bangalore', 'outstation-cab-bangalore'],
     relatedRouteSlugs: ['bangalore-to-coorg-cab', 'bangalore-to-hampi-cab'],

@@ -153,7 +153,7 @@ export default async function RouteLandingPage({ params }: { params: Promise<{ s
         </div>
 
         <section className="bg-white rounded-2xl border border-navy-light/10 p-6 sm:p-8">
-          <p className="text-sm sm:text-base text-navy leading-relaxed">{page.geoSummary}</p>
+          <p className="aeo-summary text-sm sm:text-base text-navy leading-relaxed">{page.geoSummary}</p>
         </section>
 
         {/* Distance / duration stat row */}

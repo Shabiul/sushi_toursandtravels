@@ -8,7 +8,9 @@ import { Shield, UserCheck, Headset, BadgePercent, ArrowRight, Star, MapPin, Mes
 import { getLocalBusinessSchema, getFAQSchema, getWebPageSchema, getVideoObjectSchema } from '@/lib/schema';
 import { motion } from 'framer-motion';
 import VehicleCard from '@/components/VehicleCard';
-import { sortVehiclesForDisplay, Vehicle } from '@/lib/vehicles';
+import { sortVehiclesForDisplay, Vehicle, vehicles as staticVehicles } from '@/lib/vehicles';
+import { getVehicleDetailHref } from '@/lib/vehiclePages';
+import { confirmedRate } from '@/lib/sampleFares';
 import PackageCard from '@/components/PackageCard';
 import { packages } from '@/lib/packages';
 import RouteCard, { RouteInfo } from '@/components/RouteCard';
@@ -464,6 +466,48 @@ export default function HomeClient({ initialVehicles, initialRoutes, initialRevi
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Featured: Force Urbania */}
+      <section className="py-20 bg-navy text-white" aria-labelledby="urbania-heading">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl space-y-3 mb-10">
+            <h2 id="urbania-heading" className="text-3xl sm:text-4xl font-serif font-bold">Force Urbania Rental in Bangalore</h2>
+            <p className="text-sm sm:text-base text-white/80">
+              The Force Urbania is our flagship group vehicle: a high-roof, air-conditioned van with pushback seats and a large luggage hold. Choose the 9-seater, the 12-seater Maharaja or the 16-seater, each with a confirmed per-km rate and a driver included.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            {staticVehicles.filter((v) => v.id.startsWith('force-urbania')).map((v) => {
+              const rate = confirmedRate(v);
+              const href = getVehicleDetailHref(v.id);
+              return (
+                <div key={v.id} className="rounded-2xl overflow-hidden bg-white text-navy shadow-lg flex flex-col">
+                  <div className="relative aspect-[4/3]">
+                    <Image src={v.image} alt={`${v.name} for rent in Bangalore`} title={`${v.name} rental in Bangalore`} fill sizes="(min-width: 768px) 33vw, 100vw" className="object-cover" />
+                  </div>
+                  <div className="p-5 flex flex-col gap-3 flex-1">
+                    <h3 className="text-xl font-serif font-bold">{v.name}</h3>
+                    <p className="text-sm text-navy-light">{v.seatsDisplay ?? `${v.seats} Seater`} · AC · up to about {v.luggage} bags{rate ? ` · ₹${rate}/km` : ''}</p>
+                    {href && (
+                      <Link href={href} title={`${v.name} rental details and rates`} className="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:text-primary-dark">
+                        <span>View details and rates</span>
+                        <ArrowRight className="w-4 h-4" />
+                      </Link>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-8 text-sm text-white/80 flex flex-wrap gap-x-5 gap-y-2">
+            <Link href="/vehicles/force-urbania-rental-bangalore" title="Force Urbania rental in Bangalore: 9, 12, 16 and 17 seater" className="underline font-bold">All Urbania models</Link>
+            <Link href="/blog/force-urbania-rental-cost-bangalore" title="Force Urbania rental cost in Bangalore" className="underline">Urbania rental cost guide</Link>
+            <Link href="/blog/force-urbania-16-seater-vs-tempo-traveller-bangalore" title="Force Urbania 16 seater vs Tempo Traveller" className="underline">Urbania vs Tempo Traveller</Link>
+            <Link href="/routes/bangalore-to-mysore-urbania" title="Bangalore to Mysore Force Urbania on rent" className="underline">Bangalore to Mysore by Urbania</Link>
+            <Link href="/routes/bangalore-to-coorg-urbania" title="Bangalore to Coorg Force Urbania on rent" className="underline">Bangalore to Coorg by Urbania</Link>
+          </p>
         </div>
       </section>
 

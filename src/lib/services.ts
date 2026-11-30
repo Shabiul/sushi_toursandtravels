@@ -27,7 +27,7 @@ export const servicePages: ServicePage[] = [
       'Reliable pickup and drop to and from Kempegowda International Airport (BLR), in a vehicle sized to your group.',
     heroImage: '/fleet/etios-front-01.webp',
     geoSummary:
-      'Sushi Travels provides chauffeur-driven airport taxi service in Bangalore, covering pickup and drop to Kempegowda International Airport (BLR) for solo travellers, families and groups. Vehicle options range from AC sedans to Tempo Travellers and Force Urbania vans, each with its own confirmed per-km rate and a 300 km/day minimum billing where applicable.',
+      'Yes, you can book a Bangalore airport taxi with Sushi Travels for one-way or round-trip transfers to and from Kempegowda International Airport (BLR), about 35-40 km from central Bangalore and roughly an hour by road in light traffic. Sushi Travels provides chauffeur-driven airport taxi service in Bangalore, covering pickup and drop to Kempegowda International Airport (BLR) for solo travellers, families and groups. Vehicle options range from AC sedans to Tempo Travellers and Force Urbania vans, each with its own confirmed per-km rate and a 300 km/day minimum billing where applicable.',
     bodyParagraphs: [
       'Airport transfers are one of our most frequent bookings — early-morning and late-night flights, business travellers who need a punctual pickup, and families arriving with a full set of luggage who want one vehicle instead of splitting into two cabs.',
       'For solo travellers or couples, a sedan (Toyota Etios or Maruti Suzuki Dzire) is the most economical option. Families of five to seven usually prefer the Toyota Innova or Innova Crysta for extra luggage room. Larger groups arriving together — extended families, wedding parties, or corporate teams — can book a Tempo Traveller or Force Urbania van and travel from the airport in one vehicle.',
@@ -79,7 +79,7 @@ export const servicePages: ServicePage[] = [
       {
         question: 'What is the airport taxi fare in Bangalore?',
         answer:
-          'The fare depends on the vehicle, your pickup or drop area, and the time of day, with tolls and parking billed at actuals. Call or WhatsApp us with your address and flight time for a confirmed fare before you travel.',
+          'Airport taxi fares at Sushi Travels start from our confirmed per-km rates: ₹13/km for a sedan, ₹17/km for an Innova, ₹19/km for an Innova Crysta and ₹20-22/km for a 12-seater Tempo Traveller, with a driver allowance and a 300 km/day minimum on full-day rentals. Tolls and parking are billed at actuals, and the exact fare for your pickup or drop address is confirmed before you travel — call or WhatsApp us with your address and flight time.',
       },
       {
         question: 'Do you serve both airport terminals?',
@@ -128,7 +128,7 @@ export const servicePages: ServicePage[] = [
           'No — driver food and lodging are included within the outstation per-km rate. Only driver bata, tolls, parking, permits and state taxes are additional.',
       },
     ],
-    relatedVehicleSlugs: ['tempo-traveller-rental-bangalore', 'innova-crysta-rental-bangalore', 'force-urbania-12-seater-maharaja-bangalore'],
+    relatedVehicleSlugs: ['tempo-traveller-rental-bangalore', 'innova-crysta-rental-bangalore', 'force-urbania-12-seater-maharaja-bangalore', 'force-urbania-rental-bangalore'],
     relatedServiceSlugs: ['bangalore-sightseeing-cab', 'bangalore-airport-taxi', 'corporate-transport-bangalore'],
     relatedRouteSlugs: ['bangalore-to-coorg-cab', 'bangalore-to-ooty-cab', 'bangalore-to-mysore-cab'],
   },
@@ -212,7 +212,7 @@ export const servicePages: ServicePage[] = [
           'Yes, get in touch through our contact page or WhatsApp to discuss invoicing and billing requirements for corporate accounts.',
       },
     ],
-    relatedVehicleSlugs: ['innova-crysta-rental-bangalore', 'force-urbania-16-seater-luxury-bangalore', '9-seater-luxury-tempo-traveller-bangalore'],
+    relatedVehicleSlugs: ['innova-crysta-rental-bangalore', 'force-urbania-16-seater-luxury-bangalore', 'force-urbania-rental-bangalore', '9-seater-luxury-tempo-traveller-bangalore'],
     relatedServiceSlugs: ['bangalore-airport-taxi', 'outstation-cab-bangalore', 'local-taxi-bangalore'],
     relatedLocationSlugs: ['car-rental-whitefield', 'car-rental-electronic-city', 'car-rental-marathahalli'],
   },
@@ -254,7 +254,7 @@ export const servicePages: ServicePage[] = [
           'We recommend booking wedding transport as early as possible, especially during peak wedding season, so we can confirm the right number and type of vehicles for your event.',
       },
     ],
-    relatedVehicleSlugs: ['force-urbania-16-seater-luxury-bangalore', '25-seater-mini-bus-rental-bangalore', 'tempo-traveller-rental-bangalore'],
+    relatedVehicleSlugs: ['force-urbania-16-seater-luxury-bangalore', 'force-urbania-rental-bangalore', '25-seater-mini-bus-rental-bangalore', 'tempo-traveller-rental-bangalore'],
     relatedServiceSlugs: ['corporate-transport-bangalore', 'outstation-cab-bangalore', 'bangalore-sightseeing-cab'],
   },
   {

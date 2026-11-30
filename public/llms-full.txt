@@ -2,7 +2,7 @@
 
 > Chauffeur-driven car, SUV, Tempo Traveller, Force Urbania and bus rental in Bengaluru (Bangalore), Karnataka, India — for outstation round trips, airport transfers (Kempegowda International Airport, BLR), local city use, corporate transport and weddings.
 
-Last generated: 2026-11-16. Source of truth for every price and policy below is the website; if anything here disagrees with a page, the page wins.
+Last generated: 2026-11-30. Source of truth for every price and policy below is the website; if anything here disagrees with a page, the page wins.
 
 ## Business details
 - Name: Sushi Tours & Travels (brand: Sushi Travels)
@@ -18,9 +18,10 @@ Last generated: 2026-11-16. Source of truth for every price and policy below is 
 - 12 Seater Tempo Traveller (12 Seater, AC): ₹22/km AC, ₹20/km Non-AC; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/tempo-traveller-rental-bangalore
 - 17-Seater Force Tempo Traveller (17 Seater, AC): ₹30/km AC, ₹28/km Non-AC; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/17-seater-tempo-traveller-bangalore
 - 9 Seater Tempo Traveller (9+1 Seater, AC): ₹28/km; 300 km/day minimum, driver bata ₹500/day. https://www.sushitravels.com/vehicles/9-seater-luxury-tempo-traveller-bangalore
-- Urbania 12 Seater Maharaja (12 Seater, AC): ₹45/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-12-seater-maharaja-bangalore
-- Force Urbania 9 Seater Luxury (9 Seater, AC): ₹60/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-9-seater-bangalore
-- Force Urbania (16 Seater, AC): ₹38/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-16-seater-luxury-bangalore
+- Urbania 12 Seater Maharaja (12 Seater, AC): ₹45/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore
+- Force Urbania 9 Seater Luxury (9 Seater, AC): ₹60/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore
+- Force Urbania (16 Seater, AC): ₹38/km; 300 km/day minimum, driver bata ₹700/day. https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore
+- Force Urbania 17 Seater (17 Seater, AC): Price on Request; quoted per trip. https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore
 - Toyota Etios (4 Seater, AC): ₹13/km; 300 km/day minimum, driver bata ₹400/day. https://www.sushitravels.com/vehicles/sedan-rental-bangalore
 - Maruti Suzuki Dzire (4 Seater, AC): ₹13/km; 300 km/day minimum, driver bata ₹400/day. https://www.sushitravels.com/vehicles/sedan-rental-bangalore
 - Toyota Innova (7 Seater, AC): ₹17/km; 300 km/day minimum, driver bata ₹400/day. https://www.sushitravels.com/vehicles/innova-rental-bangalore
@@ -145,6 +146,29 @@ A: Yes — this is one of our larger-capacity vehicles, well suited to outstatio
 Q: Can I book airport pickup with this vehicle?
 A: Yes, group airport pickup/drop can be arranged for large families or teams arriving together — mention your group size when enquiring.
 
+### Force Urbania Rental in Bangalore: 9, 12, 16 & 17 Seater
+Source: https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore
+Q: How much does a Force Urbania rental cost in Bangalore?
+A: The 9 seater luxury is ₹60/km, the 12 seater Maharaja ₹45/km and the 16 seater ₹38/km, with a 300 km/day minimum and driver bata per day. The 17 seater is quoted per trip.
+
+Q: How many seats does a Force Urbania have?
+A: We rent it as a 9 seater luxury, a 12 seater Maharaja, a 16 seater and a 17 seater.
+
+Q: Is the Urbania better than a Tempo Traveller?
+A: The Urbania has a high roof, more headroom and a car-like ride, but a higher per-km rate. A Tempo Traveller costs less per km, so choose the Urbania when comfort matters most.
+
+Q: Is the rate the same for local and outstation?
+A: Yes. Local rentals within Bangalore use the same per-km rate as outstation trips; call or WhatsApp us with your hours and route.
+
+Q: What is not included in the Urbania rate?
+A: Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.
+
+Q: Can I rent an Urbania for a wedding or airport pickup?
+A: Yes. Weddings, group airport transfers, corporate offsites and pilgrimages are common uses.
+
+Q: How do I book a Force Urbania?
+A: Call or WhatsApp us with your date, pickup point, destination and group size, or use the booking page. We confirm the vehicle and the fare before the trip.
+
 ### Force Urbania 9 Seater Luxury Rental in Bangalore
 Source: https://www.sushitravels.com/vehicles/force-urbania-9-seater-bangalore
 Q: How many passengers does the Force Urbania 9 Seater carry?
@@ -198,6 +222,20 @@ A: Yes — this is a popular pick for large-group outstation holidays and multi-
 
 Q: Can I book airport pickup with this vehicle?
 A: Yes, group airport pickup/drop for large families or wedding parties is available.
+
+### Force Urbania 17-Seater Rental in Bangalore
+Source: https://www.sushitravels.com/vehicles/force-urbania-17-seater-bangalore
+Q: What is the price of the Force Urbania 17-seater?
+A: It is quoted per trip based on route, duration and group size. Call or WhatsApp us with your trip details for a quote.
+
+Q: How is the 17-seater Urbania different from the 17-seater Tempo Traveller?
+A: They are different vehicles. The 17-seater Tempo Traveller has confirmed per-km rates on its own page, while the Urbania 17-seater is quoted per trip.
+
+Q: Can I book it for outstation trips and weddings?
+A: Yes. Large-group outstation holidays and wedding transportation are the main uses for this vehicle.
+
+Q: Are tolls and parking included?
+A: Tolls, parking, permits and state taxes are billed at actuals unless your quote says otherwise.
 
 ### 25 Seater Mini Bus for Rent in Bangalore
 Source: https://www.sushitravels.com/vehicles/25-seater-mini-bus-rental-bangalore
@@ -275,7 +313,7 @@ Q: How long does it take to reach Bangalore airport by taxi?
 A: The airport is roughly 35–40 km from central Bangalore. Plan on about an hour in light traffic and longer during weekday peak hours, so leave extra buffer when you are catching a flight.
 
 Q: What is the airport taxi fare in Bangalore?
-A: The fare depends on the vehicle, your pickup or drop area, and the time of day, with tolls and parking billed at actuals. Call or WhatsApp us with your address and flight time for a confirmed fare before you travel.
+A: Airport taxi fares at Sushi Travels start from our confirmed per-km rates: ₹13/km for a sedan, ₹17/km for an Innova, ₹19/km for an Innova Crysta and ₹20-22/km for a 12-seater Tempo Traveller, with a driver allowance and a 300 km/day minimum on full-day rentals. Tolls and parking are billed at actuals, and the exact fare for your pickup or drop address is confirmed before you travel — call or WhatsApp us with your address and flight time.
 
 Q: Do you serve both airport terminals?
 A: Yes — tell us your terminal and airline when booking, along with your flight number, and your driver will be briefed for the right pickup point.
@@ -1123,6 +1161,88 @@ A: Tolls, parking, state permit and entry fees, night allowance after 10:00 PM a
 Q: Is fuel included in the rate?
 A: Yes. Fuel, vehicle insurance and routine maintenance are covered by Sushi Travels and not billed separately.
 
+### Bangalore Airport Taxi Guide: Time, Fare and Booking
+Source: https://www.sushitravels.com/blog/bangalore-airport-taxi-guide
+Q: How far is Bangalore airport from the city centre?
+A: Kempegowda International Airport is roughly 35-40 km from central Bangalore. The drive takes about an hour in light traffic and longer at peak hours.
+
+Q: How much does a taxi from Bangalore airport cost?
+A: Our fares start from per-km rates: ₹13/km for a sedan, ₹19/km for an Innova Crysta and ₹28/km for a 9-seater Tempo Traveller. The exact fare for your address is confirmed before you travel, and tolls and parking are billed at actuals.
+
+Q: Can I book a one-way airport drop?
+A: Yes. One-way pickup and drop are both available, and you do not need to book a round trip.
+
+Q: Do you track flights?
+A: Share your flight number when booking and we will adjust the pickup timing for early or delayed landings on request.
+
+Q: Which vehicle is best for a family with luggage?
+A: An Innova or Innova Crysta suits a family of five to seven with several bags. Larger groups are better in a Tempo Traveller or Force Urbania.
+
+### Bangalore to Hampi by Car: Distance, Time and Trip Cost
+Source: https://www.sushitravels.com/blog/bangalore-to-hampi-by-car-guide
+Q: How far is Hampi from Bangalore by road?
+A: About 340 km, which takes roughly 6-7 hours each way depending on traffic and stops.
+
+Q: Can Hampi be done as a day trip from Bangalore?
+A: It is not practical. The round trip is about 680 km, so we recommend at least two days, and three if you want to see the monuments without rushing.
+
+Q: How much does a Bangalore to Hampi cab cost?
+A: For a 2-day round trip we estimate about ₹9,640 in a sedan, ₹13,720 in an Innova Crysta and ₹16,360 in a 12-seater Tempo Traveller, before tolls, parking, entry fees and GST.
+
+Q: What is the best time to visit Hampi?
+A: October to February is the most comfortable season for walking between the monuments.
+
+Q: Is fuel included in the fare?
+A: Yes. Fuel, vehicle insurance and routine maintenance are covered by Sushi Travels and are not billed separately.
+
+### 9 Seater Tempo Traveller vs Innova Crysta in Bangalore
+Source: https://www.sushitravels.com/blog/9-seater-tempo-traveller-vs-innova-crysta-bangalore
+Q: How many people fit in an Innova Crysta?
+A: Our Innova Crysta is a 7 Seater vehicle.
+
+Q: Is a Tempo Traveller cheaper than an Innova Crysta?
+A: The Crysta has the lower total because its rate is ₹19/km against ₹28/km. For 8 or 9 people the Tempo Traveller can still cost less per person.
+
+Q: Which has more luggage space?
+A: The 9-seater Tempo Traveller, with room for about 10 bags against about 5 in the Crysta.
+
+Q: Is fuel included in the rate?
+A: Yes. Fuel, insurance and routine maintenance are covered by Sushi Travels. Tolls, parking, permits, entry fees and 5% GST are extra.
+
+### Force Urbania 9 Seater Luxury: Rental Guide for Bangalore
+Source: https://www.sushitravels.com/blog/force-urbania-9-seater-luxury-bangalore-guide
+Q: How much does the Force Urbania 9 seater cost per km?
+A: ₹60 per km, with a 300 km daily minimum and ₹700 driver bata per day. The same rate applies to local and outstation rentals.
+
+Q: How many people fit in the Urbania 9 seater?
+A: Nine passengers on leather recliner-style seats, plus the driver.
+
+Q: Is the Urbania 9 seater better than a Tempo Traveller?
+A: It is more comfortable and more spacious, but it costs more per km. A 9+1 Tempo Traveller is the lower-cost option for the same group size.
+
+Q: Does it have air conditioning?
+A: Yes. It has roof-mounted AC for the full cabin.
+
+Q: What is not included in the estimate?
+A: Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.
+
+### Urbania 12 Seater Maharaja: Rental Guide for Bangalore
+Source: https://www.sushitravels.com/blog/urbania-12-seater-maharaja-bangalore-guide
+Q: How much is the Urbania 12 seater Maharaja per km?
+A: ₹45 per km, with a 300 km daily minimum and ₹700 driver bata per day. The same rate applies to local and outstation rentals.
+
+Q: Why is it called the Maharaja?
+A: Maharaja is the name used for our 12-seater trim of the Force Urbania, which has captain-style pushback seats and a premium cabin.
+
+Q: Is the Maharaja cheaper than a 12-seater Tempo Traveller?
+A: No. A 12-seater Tempo Traveller is ₹22/km (AC) against ₹45/km for the Maharaja. You pay more for the premium cabin.
+
+Q: How much luggage can it carry?
+A: About 12 bags in the rear cargo hold.
+
+Q: What is not included in the estimate?
+A: Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.
+
 ## Core pages
 - [Fleet](https://www.sushitravels.com/fleet): Tempo Travellers (9, 12, 17 seater) and the full vehicle list
 - [Vehicle categories](https://www.sushitravels.com/vehicles)
@@ -1143,9 +1263,11 @@ A: Yes. Fuel, vehicle insurance and routine maintenance are covered by Sushi Tra
 - [12-Seater Tempo Traveller Rental in Bangalore](https://www.sushitravels.com/vehicles/tempo-traveller-rental-bangalore)
 - [9 Seater Tempo Traveller Rental in Bangalore](https://www.sushitravels.com/vehicles/9-seater-luxury-tempo-traveller-bangalore)
 - [17-Seater Force Tempo Traveller Rental in Bangalore](https://www.sushitravels.com/vehicles/17-seater-tempo-traveller-bangalore)
+- [Force Urbania Rental in Bangalore: 9, 12, 16 & 17 Seater](https://www.sushitravels.com/vehicles/force-urbania-rental-bangalore)
 - [Force Urbania 9 Seater Luxury Rental in Bangalore](https://www.sushitravels.com/vehicles/force-urbania-9-seater-bangalore)
 - [Urbania 12 Seater Maharaja Rental in Bangalore](https://www.sushitravels.com/vehicles/force-urbania-12-seater-maharaja-bangalore)
 - [Force Urbania Luxury 16-Seater Rental in Bangalore](https://www.sushitravels.com/vehicles/force-urbania-16-seater-luxury-bangalore)
+- [Force Urbania 17-Seater Rental in Bangalore](https://www.sushitravels.com/vehicles/force-urbania-17-seater-bangalore)
 - [25 Seater Mini Bus for Rent in Bangalore](https://www.sushitravels.com/vehicles/25-seater-mini-bus-rental-bangalore)
 - [50-Seater Bus Rental in Bangalore](https://www.sushitravels.com/vehicles/50-seater-bus-rental-bangalore)
 - [Bus for Rent in Bangalore — Mini Bus & Coach Rental](https://www.sushitravels.com/vehicles/bus-rental-bangalore)
@@ -1221,6 +1343,11 @@ A: Yes. Fuel, vehicle insurance and routine maintenance are covered by Sushi Tra
 - [Bangalore to Ooty by Cab: Trip Guide](https://www.sushitravels.com/blog/bangalore-to-ooty-trip-guide)
 - [Tempo Traveller Rental Cost in Bangalore](https://www.sushitravels.com/blog/tempo-traveller-rental-cost-bangalore)
 - [Force Urbania Rental Cost in Bangalore](https://www.sushitravels.com/blog/force-urbania-rental-cost-bangalore)
+- [Bangalore Airport Taxi Guide: Time, Fare and Booking](https://www.sushitravels.com/blog/bangalore-airport-taxi-guide)
+- [Bangalore to Hampi by Car: Distance, Time and Trip Cost](https://www.sushitravels.com/blog/bangalore-to-hampi-by-car-guide)
+- [9 Seater Tempo Traveller vs Innova Crysta in Bangalore](https://www.sushitravels.com/blog/9-seater-tempo-traveller-vs-innova-crysta-bangalore)
+- [Force Urbania 9 Seater Luxury: Rental Guide for Bangalore](https://www.sushitravels.com/blog/force-urbania-9-seater-luxury-bangalore-guide)
+- [Urbania 12 Seater Maharaja: Rental Guide for Bangalore](https://www.sushitravels.com/blog/urbania-12-seater-maharaja-bangalore-guide)
 
 ## Policies
 - [Terms & conditions](https://www.sushitravels.com/terms-and-conditions)

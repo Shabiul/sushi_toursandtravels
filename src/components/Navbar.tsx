@@ -37,6 +37,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Home', href: '/' },
     { name: 'Our Fleet', href: '/fleet' },
+    { name: 'Urbania Rental', href: '/vehicles/force-urbania-rental-bangalore' },
     { name: 'Services', href: '/services' },
     { name: 'Tours & Packages', href: '/tours-and-packages' },
     { name: 'Blog', href: '/blog' },

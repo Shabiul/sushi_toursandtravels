@@ -1,5 +1,6 @@
 'use client';
 
+import { detectLeadSource } from '@/lib/leadSource';
 import React, { useState, useEffect } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -124,7 +125,9 @@ export default function BookingForm() {
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               ...currentValues,
-              bookingId: randomId
+              bookingId: randomId,
+              leadSource: detectLeadSource(),
+              landingPage: window.location.pathname,
             })
           });
           if (response.ok) {

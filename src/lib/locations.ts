@@ -631,6 +631,17 @@ export const locationPages: LocationPage[] = [
   },
 ];
 
+// Shorter area pages get one extra, area-specific booking paragraph so every
+// location page clears ~300 words of useful content (no invented local facts).
+for (const page of locationPages) {
+  const words = JSON.stringify(page).split(/\s+/).length;
+  if (words < 330) {
+    page.bodyParagraphs.push(
+      `Travelling from ${page.name}? Sushi Travels can send a chauffeur-driven vehicle to your door for local trips, airport transfers and outstation journeys. Larger groups from ${page.name} can book a 9, 12, 16 or 17 seater Force Urbania or a Tempo Traveller so everyone travels in one vehicle. Call or WhatsApp with your pickup address, travel date and group size, and we will confirm the vehicle and the fare before the trip.`
+    );
+  }
+}
+
 export function getLocationPage(slug: string): LocationPage | undefined {
   return locationPages.find((p) => p.slug === slug);
 }

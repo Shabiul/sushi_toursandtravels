@@ -386,6 +386,36 @@ export const vehicles: Vehicle[] = [
   },
 
   // ---------------------------------------------------------------------
+  // Force Urbania 17 Seater — added 2026-11-30, Price on Request (no confirmed
+  // rate yet). Uses the 16-seater Urbania photos until real 17-seater photos
+  // are supplied. Luggage figure copied from the 16-seater; confirm and update.
+  // ---------------------------------------------------------------------
+  {
+    id: 'force-urbania-17-seater',
+    name: 'Force Urbania 17 Seater',
+    type: 'Tempo Traveller',
+    seats: 17,
+    seatsDisplay: '17 Seater',
+    ac: true,
+    luggage: 14,
+    ratePerKm: 0,
+    priceDisplay: 'Price on Request',
+    acOnly: true,
+    features: [
+      'Force Urbania high-roof body',
+      'Air-conditioned cabin for 17 passengers',
+      'Rear luggage hold for group baggage',
+      'Best for large families, wedding groups & corporate offsites',
+      'Custom quote based on route, duration & group size',
+    ],
+    image: '/fleet/force-urbania-16-seater-front-01.webp',
+    images: ['/fleet/force-urbania-16-seater-front-01.webp', '/fleet/force-urbania-16-seater-side-01.webp'],
+    description:
+      'The Force Urbania 17 Seater carries the largest group in the Urbania range in one air-conditioned van, for large family holidays, wedding transportation and corporate offsites out of Bangalore. Pricing is quoted per trip based on route, duration and group size: call or WhatsApp us for a quote.',
+    sortOrder: 5,
+  },
+
+  // ---------------------------------------------------------------------
   // Sedans — both priced under the confirmed Sedan tier (₹13/km, ₹400 bata)
   // ---------------------------------------------------------------------
   {

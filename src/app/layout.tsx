@@ -93,6 +93,7 @@ export const metadata: Metadata = {
   manifest: '/site.webmanifest',
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } : undefined,
   },
 };
 
@@ -117,6 +118,13 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col bg-cream font-sans text-navy">
+        {/* Google Tag Manager (container GTM-KTSVV5ZB) */}
+        <Script id="gtm-loader" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KTSVV5ZB');`}
+        </Script>
+        <noscript>
+          <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KTSVV5ZB" height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} />
+        </noscript>
         {/* Google tag (gtag.js) for Google Ads & Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-18310323966"

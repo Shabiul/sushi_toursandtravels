@@ -4,6 +4,7 @@ import nodemailer from 'nodemailer';
 import { connectDB, prisma } from '@/lib/db';
 import { verifyToken } from '@/lib/jwt';
 import { bookingSchema } from '@/lib/validations';
+import { pushLeadToSheet } from '@/lib/sheets';
 import { rateLimit, getClientIp } from '@/lib/rateLimit';
 
 function toClientBooking(booking: any) {
@@ -99,6 +100,21 @@ export async function POST(req: Request) {
         specialRequests: validatedData.specialRequests || '',
         status: 'New',
       },
+    });
+
+    // Store the lead in the designated Google Sheet (never blocks or fails the booking)
+    await pushLeadToSheet({
+      name: newBooking.fullName,
+      email: newBooking.email,
+      phone: newBooking.mobile,
+      destination: newBooking.dropLocation,
+      startDate: newBooking.date,
+      endDate: newBooking.returnDate || '',
+      groupSize: newBooking.passengers,
+      budget: '',
+      notes: [`Booking ${newBooking.bookingId}`, `${newBooking.tripType}`, `Pickup: ${newBooking.pickupLocation}`, `Time: ${newBooking.time}`, `Vehicle: ${newBooking.vehicleType}`, newBooking.specialRequests].filter(Boolean).join(' | '),
+      leadSource: String(data.leadSource || 'Direct').slice(0, 40),
+      landingPage: String(data.landingPage || '').slice(0, 200),
     });
 
     // Send WhatsApp details message (Simulated via server console logs)

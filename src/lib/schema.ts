@@ -354,6 +354,7 @@ export function getWebPageSchema(params: {
     description: params.description,
     url: `${SITE_URL}${params.url}`,
     inLanguage: 'en-IN',
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.aeo-summary'] },
     datePublished: params.datePublished || '2024-01-15T08:00:00+05:30',
     dateModified: params.dateModified || '2026-10-05T08:00:00+05:30',
     author: {

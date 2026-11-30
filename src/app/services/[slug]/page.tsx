@@ -122,7 +122,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         </div>
 
         <section className="bg-white rounded-2xl border border-navy-light/10 p-6 sm:p-8">
-          <p className="text-sm sm:text-base text-navy leading-relaxed">{page.geoSummary}</p>
+          <p className="aeo-summary text-sm sm:text-base text-navy leading-relaxed">{page.geoSummary}</p>
         </section>
 
         <section className="relative aspect-[21/9] rounded-2xl overflow-hidden border border-navy-light/10 shadow-sm">

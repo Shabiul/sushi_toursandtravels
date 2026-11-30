@@ -191,7 +191,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <ShieldCheck className="w-4 h-4" />
             <span>Key Travel Facts &amp; Geography</span>
           </div>
-          <p className="text-sm sm:text-base text-navy leading-relaxed">{post.geoSummary}</p>
+          <p className="aeo-summary text-sm sm:text-base text-navy leading-relaxed">{post.geoSummary}</p>
         </section>
 
         {/* Story content / Structured Sections */}

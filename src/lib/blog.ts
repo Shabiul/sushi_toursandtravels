@@ -1,6 +1,6 @@
 import { Faq } from '@/components/FaqAccordion';
 import { vehicles } from './vehicles';
-import { getSampleFares } from './sampleFares';
+import { getSampleFares, tripFare } from './sampleFares';
 
 // Numbers in the Tempo Traveller cost guide are computed from the vehicle data
 // (same source as the rate tables on the vehicle pages), never typed by hand.
@@ -18,6 +18,19 @@ const TT17 = ttVehicle('force-tempo-traveller-17-seater');
 const U9 = ttVehicle('force-urbania-9-seater');
 const U12 = ttVehicle('force-urbania-maharaja-12-seater');
 const U16 = ttVehicle('force-urbania-luxury-16-seater');
+const SEDAN = ttVehicle('toyota-etios');
+const CRYSTA = ttVehicle('toyota-innova-crysta');
+const CRYSTA_OOTY = CRYSTA.fares.rows[2];
+const TT9_OOTY = TT9.fares.rows[2];
+const hampiFare = (id: string) => {
+  const v = vehicles.find((x) => x.id === id)!;
+  const f = tripFare(v, 340, 2);
+  if (!f) throw new Error(`blog.ts: no hampi fare for ${id}`);
+  return { v, f };
+};
+const { v: HAMPI_SEDAN_V, f: HAMPI_SEDAN } = hampiFare('toyota-etios');
+const { v: HAMPI_CRYSTA_V, f: HAMPI_CRYSTA } = hampiFare('toyota-innova-crysta');
+const { v: HAMPI_TT12_V, f: HAMPI_TT12 } = hampiFare('tempo-traveller');
 
 export interface BlogCitation {
   authority: string;
@@ -1682,6 +1695,434 @@ export const blogPosts: BlogPost[] = [
       { label: 'Urbania 12 seater Maharaja', href: '/vehicles/force-urbania-12-seater-maharaja-bangalore', title: 'Urbania 12 Seater Maharaja Rental in Bangalore' },
       { label: 'Force Urbania 16 seater', href: '/vehicles/force-urbania-16-seater-luxury-bangalore', title: 'Force Urbania 16 Seater Rental in Bangalore' },
       { label: 'Bangalore to Mysore Urbania fare', href: '/routes/bangalore-to-mysore-urbania', title: 'Bangalore to Mysore Force Urbania on Rent' },
+      { label: 'Bangalore to Coorg Urbania fare', href: '/routes/bangalore-to-coorg-urbania', title: 'Bangalore to Coorg Force Urbania on Rent' },
+    ],
+  },
+  {
+    slug: 'bangalore-airport-taxi-guide',
+    title: 'Bangalore Airport Taxi Guide: Time, Fare and Booking',
+    seoTitle: 'Bangalore Airport Taxi: Fares & Booking Guide',
+    metaDescription:
+      'Bangalore airport taxi guide: how far Kempegowda Airport (BLR) is, how long the drive takes, which vehicle to book and how our per-km fares are worked out.',
+    excerpt:
+      'How far Kempegowda Airport is from the city, how long a taxi takes, which vehicle suits your group and what an airport transfer is billed on.',
+    publishDate: '2026-11-30',
+    dateModified: '2026-11-30',
+    author: 'Sushi Travels Editorial Team',
+    authorRole: 'Bangalore Chauffeur & Outstation Travel Desk',
+    authorBio: 'The Sushi Travels team plans and runs chauffeur-driven trips out of Bangalore, and writes these guides from the rates and routes we actually operate.',
+    reviewer: 'Sushi Travels Editorial & Safety Advisory Board',
+    coverImage: '/fleet/etios-front-01.webp',
+    images: ['/fleet/etios-front-01.webp', '/fleet/innova-crysta-front-01.webp', '/fleet/tempo-traveller-9-seater-front-01.webp'],
+    imageAltPrefix: 'Airport taxi in Bangalore',
+    geoSummary: `Kempegowda International Airport (BLR) is about 35-40 km from central Bangalore, roughly an hour by road in light traffic and longer at peak hours. Sushi Travels bills airport taxis on the same confirmed per-km rates as the rest of the fleet: ${inr(SEDAN.fares.rate)}/km for a sedan, ${inr(CRYSTA.fares.rate)}/km for an Innova Crysta and ${inr(TT9.fares.rate)}/km for a 9-seater Tempo Traveller. Tolls and parking are billed at actuals, and the exact fare for your address is confirmed before you travel.`,
+    bodyParagraphs: [
+      `Kempegowda International Airport is well outside the city, so the choice of vehicle and the time you leave matter more than most travellers expect. This guide covers distance, travel time, which vehicle fits which group, and how an airport transfer is priced.`,
+    ],
+    sections: [
+      {
+        heading: 'How far is the airport and how long does the drive take?',
+        paragraphs: [
+          `The airport is about 35-40 km from central Bangalore. In light traffic the drive takes about an hour. On weekday mornings and evenings it can take noticeably longer, so for a departure we suggest leaving with a generous buffer rather than working back from the check-in cut-off.`,
+          `Distances from other parts of the city vary. Areas on the north side such as Hebbal are closer, while Electronic City, Jayanagar or Whitefield are a longer drive. Give us your exact pickup or drop address and we will confirm the fare for that trip.`,
+        ],
+      },
+      {
+        heading: 'Which vehicle should you book?',
+        paragraphs: [
+          `Pick the vehicle by passengers and luggage, not just by price. A sedan suits one or two people with standard luggage. A family of five to seven with several bags is more comfortable in an Innova or Innova Crysta. A group of eight or more, or a wedding party arriving together, can travel in one Tempo Traveller or Force Urbania instead of splitting into two cabs.`,
+        ],
+        table: {
+          caption: 'Vehicles for airport transfers from Bangalore',
+          headers: ['Vehicle', 'Seats', 'Rate per km', 'Best for'],
+          rows: [
+            [SEDAN.v.name, SEDAN.v.seatsDisplay ?? '', inr(SEDAN.fares.rate), 'Solo travellers and couples'],
+            [CRYSTA.v.name, CRYSTA.v.seatsDisplay ?? '', inr(CRYSTA.fares.rate), 'Families with luggage'],
+            [TT9.v.name, TT9.v.seatsDisplay ?? '', inr(TT9.fares.rate), 'Small groups travelling together'],
+            [TT12.v.name, TT12.v.seatsDisplay ?? '', `${inr(TT12.fares.rate)} (AC)`, 'Larger groups'],
+          ],
+        },
+      },
+      {
+        heading: 'How an airport taxi fare is worked out',
+        paragraphs: [
+          `Our fares come from the per-km rate of the vehicle, with a driver allowance. Full-day rentals carry a ${SEDAN.fares.minKm} km per day minimum. The exact amount for an airport pickup or drop depends on your address and the time of day, so we confirm it with you before the trip rather than quoting a flat figure that may not fit your route.`,
+          `Tolls on the airport road, parking and permit charges are paid at actuals, and 5% GST applies to the invoice. We do not apply surge pricing.`,
+        ],
+        highlightBox: {
+          title: 'Information to have ready when you book',
+          text: 'Pickup or drop address, travel date and time, flight number and terminal, number of passengers and the amount of luggage. With these we can confirm the vehicle and the fare in one message.',
+        },
+      },
+      {
+        heading: 'Tips for a smooth airport transfer',
+        paragraphs: [
+          `Book ahead for early-morning and late-night flights, when options are thinner. Share your flight number so we can adjust the pickup if the flight lands early or late. For departures, plan the drive around the traffic on your travel day, not around the best case. If you are travelling on to Mysore, Coorg or Ooty after landing, ask us to quote the airport pickup and the onward trip together.`,
+        ],
+      },
+    ],
+    citations: [],
+    faqs: [
+      { question: 'How far is Bangalore airport from the city centre?', answer: 'Kempegowda International Airport is roughly 35-40 km from central Bangalore. The drive takes about an hour in light traffic and longer at peak hours.' },
+      { question: 'How much does a taxi from Bangalore airport cost?', answer: `Our fares start from per-km rates: ${inr(SEDAN.fares.rate)}/km for a sedan, ${inr(CRYSTA.fares.rate)}/km for an Innova Crysta and ${inr(TT9.fares.rate)}/km for a 9-seater Tempo Traveller. The exact fare for your address is confirmed before you travel, and tolls and parking are billed at actuals.` },
+      { question: 'Can I book a one-way airport drop?', answer: 'Yes. One-way pickup and drop are both available, and you do not need to book a round trip.' },
+      { question: 'Do you track flights?', answer: 'Share your flight number when booking and we will adjust the pickup timing for early or delayed landings on request.' },
+      { question: 'Which vehicle is best for a family with luggage?', answer: 'An Innova or Innova Crysta suits a family of five to seven with several bags. Larger groups are better in a Tempo Traveller or Force Urbania.' },
+    ],
+    relatedLinks: [
+      { label: 'Bangalore airport taxi service', href: '/services/bangalore-airport-taxi', title: 'Bangalore Airport Taxi (BLR) Pickup & Drop' },
+      { label: 'Sedan rental in Bangalore', href: '/vehicles/sedan-rental-bangalore', title: 'Sedan Rental in Bangalore with Driver' },
+      { label: 'Innova Crysta rental', href: '/vehicles/innova-crysta-rental-bangalore', title: 'Innova Crysta Rental in Bangalore' },
+      { label: '9 seater Tempo Traveller', href: '/vehicles/9-seater-luxury-tempo-traveller-bangalore', title: '9 Seater Luxury Tempo Traveller in Bangalore' },
+    ],
+  },
+  {
+    slug: 'bangalore-to-hampi-by-car-guide',
+    title: 'Bangalore to Hampi by Car: Distance, Time and Trip Cost',
+    seoTitle: 'Bangalore to Hampi by Car: Distance, Time & Cost',
+    metaDescription:
+      'Bangalore to Hampi by car: about 340 km, 6-7 hours each way. Route, best time to go, a 2-day plan and worked trip costs for a sedan, Crysta and Tempo Traveller.',
+    excerpt:
+      'The Bangalore to Hampi drive in plain numbers: distance, time, a sensible 2-day plan and what the trip costs in a sedan, Innova Crysta or Tempo Traveller.',
+    publishDate: '2026-11-30',
+    dateModified: '2026-11-30',
+    author: 'Sushi Travels Editorial Team',
+    authorRole: 'Bangalore Chauffeur & Outstation Travel Desk',
+    authorBio: 'The Sushi Travels team plans and runs chauffeur-driven outstation trips out of Bangalore, and writes these guides from the rates and routes we actually operate.',
+    reviewer: 'Sushi Travels Editorial & Safety Advisory Board',
+    coverImage: '/hampi.webp',
+    images: ['/hampi.webp'],
+    imageAltPrefix: 'Hampi, Karnataka',
+    geoSummary: `Hampi is about 340 km from Bangalore, a drive of roughly 6-7 hours each way, so the trip works best as a 2-day round trip. For two days and about ${HAMPI_SEDAN.billedKm} billed km, a sedan costs about ${inr(HAMPI_SEDAN.total)}, an Innova Crysta about ${inr(HAMPI_CRYSTA.total)} and a 12-seater Tempo Traveller about ${inr(HAMPI_TT12.total)}, before tolls, parking, entry fees and GST.`,
+    bodyParagraphs: [
+      `Hampi, the ruined capital of the Vijayanagara Empire, is a UNESCO World Heritage Site and one of the most rewarding long drives from Bangalore. It is far enough that planning matters: the road time, the number of days and the vehicle decide how comfortable the trip is.`,
+    ],
+    sections: [
+      {
+        heading: 'Distance, time and route',
+        paragraphs: [
+          `Hampi is approximately 340 km from Bangalore and the drive takes about 6-7 hours one way depending on traffic and stops. The usual route heads north-west out of Bangalore towards Tumakuru and Chitradurga and then on to Hospet, the nearest town to Hampi.`,
+          `Leave early. A 5:30-6:00 AM start gets you to Hampi by the afternoon with time for a first look at the monuments before sunset.`,
+        ],
+      },
+      {
+        heading: 'A sensible 2-day plan',
+        paragraphs: [
+          `Day 1 is mostly driving. Reach Hampi in the afternoon, check in, and see the Virupaksha Temple area and Hampi Bazaar at a relaxed pace.`,
+          `Day 2 is for the monuments that are spread out: the Vittala Temple with its Stone Chariot, the Lotus Mahal and Elephant Stables, and the Royal Enclosure. Start early, because sites are open-air and the middle of the day is hot. Begin the return drive by the afternoon so you are back in Bangalore at a reasonable hour.`,
+          `A third day is worth adding if you want to see Hampi without rushing or take in Anegundi and the Tungabhadra riverside.`,
+        ],
+      },
+      {
+        heading: 'Best time to go',
+        paragraphs: [
+          `The cooler months from October to February are the most comfortable for walking between monuments. Summer afternoons are very hot. During the monsoon the landscape is green, but wet weather can slow sightseeing.`,
+        ],
+      },
+      {
+        heading: 'What the trip costs',
+        paragraphs: [
+          `Fares are worked out as billed km × per-km rate + driver bata × days. A Bangalore to Hampi round trip is about 680 km, which is above the ${HAMPI_SEDAN.minKm} km per day minimum for two days, so you are billed for the actual distance.`,
+        ],
+        table: {
+          caption: 'Bangalore to Hampi, 2-day round trip (excludes tolls, parking, entry fees and GST)',
+          headers: ['Vehicle', 'Seats', 'Rate per km', 'Billed km', 'Estimated total'],
+          rows: [
+            [HAMPI_SEDAN_V.name, HAMPI_SEDAN_V.seatsDisplay ?? '', inr(HAMPI_SEDAN.rate), String(HAMPI_SEDAN.billedKm), inr(HAMPI_SEDAN.total)],
+            [HAMPI_CRYSTA_V.name, HAMPI_CRYSTA_V.seatsDisplay ?? '', inr(HAMPI_CRYSTA.rate), String(HAMPI_CRYSTA.billedKm), inr(HAMPI_CRYSTA.total)],
+            [HAMPI_TT12_V.name, HAMPI_TT12_V.seatsDisplay ?? '', `${inr(HAMPI_TT12.rate)} (AC)`, String(HAMPI_TT12.billedKm), inr(HAMPI_TT12.total)],
+          ],
+        },
+        highlightBox: {
+          title: 'Not included in the estimate',
+          text: 'Tolls, parking, monument entry fees, hotel stays, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.',
+        },
+      },
+      {
+        heading: 'Choosing a vehicle for the long drive',
+        paragraphs: [
+          `On a 6-7 hour drive, seat comfort and luggage space count. A sedan works for a couple or a small family. An Innova Crysta gives a family of up to seven more room. For a group of friends or an extended family, a Tempo Traveller keeps everyone in one vehicle and splits the cost across more people.`,
+        ],
+      },
+    ],
+    citations: [],
+    faqs: [
+      { question: 'How far is Hampi from Bangalore by road?', answer: 'About 340 km, which takes roughly 6-7 hours each way depending on traffic and stops.' },
+      { question: 'Can Hampi be done as a day trip from Bangalore?', answer: 'It is not practical. The round trip is about 680 km, so we recommend at least two days, and three if you want to see the monuments without rushing.' },
+      { question: 'How much does a Bangalore to Hampi cab cost?', answer: `For a 2-day round trip we estimate about ${inr(HAMPI_SEDAN.total)} in a sedan, ${inr(HAMPI_CRYSTA.total)} in an Innova Crysta and ${inr(HAMPI_TT12.total)} in a 12-seater Tempo Traveller, before tolls, parking, entry fees and GST.` },
+      { question: 'What is the best time to visit Hampi?', answer: 'October to February is the most comfortable season for walking between the monuments.' },
+      { question: 'Is fuel included in the fare?', answer: 'Yes. Fuel, vehicle insurance and routine maintenance are covered by Sushi Travels and are not billed separately.' },
+    ],
+    relatedLinks: [
+      { label: 'Bangalore to Hampi cab', href: '/routes/bangalore-to-hampi-cab', title: 'Bangalore to Hampi Cab Service' },
+      { label: 'Innova Crysta rental', href: '/vehicles/innova-crysta-rental-bangalore', title: 'Innova Crysta Rental in Bangalore' },
+      { label: 'Tempo Traveller rental', href: '/vehicles/tempo-traveller-rental-bangalore', title: 'Tempo Traveller Rental in Bangalore' },
+      { label: 'Outstation cab service', href: '/services/outstation-cab-bangalore', title: 'Outstation Cab Service from Bangalore' },
+    ],
+  },
+  {
+    slug: '9-seater-tempo-traveller-vs-innova-crysta-bangalore',
+    title: '9 Seater Tempo Traveller vs Innova Crysta in Bangalore',
+    seoTitle: '9 Seater Tempo Traveller vs Innova Crysta: Cost',
+    metaDescription:
+      '9 seater Tempo Traveller vs Innova Crysta for Bangalore trips: seats, luggage space, per-km rates and a worked Mysore and Ooty cost per person for each.',
+    excerpt:
+      'Which is better for 6 to 9 people: a 9-seater Tempo Traveller or an Innova Crysta? Seats, luggage, rates and cost per person on real trips.',
+    publishDate: '2026-11-30',
+    dateModified: '2026-11-30',
+    author: 'Sushi Travels Editorial Team',
+    authorRole: 'Bangalore Chauffeur & Outstation Travel Desk',
+    authorBio: 'The Sushi Travels team plans and runs chauffeur-driven outstation trips out of Bangalore, and writes these guides from the rates and routes we actually operate.',
+    reviewer: 'Sushi Travels Editorial & Safety Advisory Board',
+    coverImage: '/fleet/tempo-traveller-9-seater-interior-01.webp',
+    images: ['/fleet/tempo-traveller-9-seater-interior-01.webp', '/fleet/innova-crysta-front-01.webp'],
+    imageAltPrefix: '9 seater Tempo Traveller and Innova Crysta in Bangalore',
+    geoSummary: `The Innova Crysta seats ${CRYSTA.v.seats} at ${inr(CRYSTA.fares.rate)}/km, while the 9-seater Tempo Traveller seats 9 passengers at ${inr(TT9.fares.rate)}/km. The Crysta is cheaper in total for up to 7 people, but with 8 or 9 people the Tempo Traveller usually costs less per person and carries more luggage.`,
+    bodyParagraphs: [
+      `For a group of six to nine people, the choice is usually between an Innova Crysta and a 9-seater Tempo Traveller. The answer depends on how many people travel, how much luggage they carry and how long the trip is.`,
+    ],
+    sections: [
+      {
+        heading: 'Seats and luggage',
+        paragraphs: [
+          `The Innova Crysta is a ${CRYSTA.v.seatsDisplay} SUV with space for about ${CRYSTA.v.luggage} bags. The 9-seater Tempo Traveller is a ${TT9.v.seatsDisplay} van with room for about ${TT9.v.luggage} bags. If your group is seven or fewer with modest luggage, either works. At eight or nine passengers only the Tempo Traveller seats everyone in one vehicle.`,
+        ],
+        table: {
+          caption: 'Innova Crysta vs 9 seater Tempo Traveller',
+          headers: ['', 'Innova Crysta', '9 Seater Tempo Traveller'],
+          rows: [
+            ['Seats', CRYSTA.v.seatsDisplay ?? '', TT9.v.seatsDisplay ?? ''],
+            ['Luggage (approx. bags)', String(CRYSTA.v.luggage), String(TT9.v.luggage)],
+            ['Rate per km', inr(CRYSTA.fares.rate), inr(TT9.fares.rate)],
+            ['Driver bata per day', inr(CRYSTA.fares.bata), inr(TT9.fares.bata)],
+            ['Minimum per day', `${CRYSTA.fares.minKm} km`, `${TT9.fares.minKm} km`],
+          ],
+        },
+      },
+      {
+        heading: 'Cost on real trips',
+        paragraphs: [
+          `Both vehicles are billed on the same formula: billed km × rate + driver bata × days. Here are two common trips from Bangalore.`,
+        ],
+        table: {
+          caption: 'Estimated trip cost (excludes tolls, parking, permits, entry fees and GST)',
+          headers: ['Trip', 'Vehicle', 'Billed km', 'Total', 'Per person (if full)'],
+          rows: [
+            ['Mysore, 1 day', CRYSTA.v.name, String(CRYSTA.mysore.billedKm), inr(CRYSTA.mysore.total), CRYSTA.mysore.perPerson ? inr(CRYSTA.mysore.perPerson) : '-'],
+            ['Mysore, 1 day', TT9.v.name, String(TT9.mysore.billedKm), inr(TT9.mysore.total), TT9.mysore.perPerson ? inr(TT9.mysore.perPerson) : '-'],
+            ['Ooty, 2 days', CRYSTA.v.name, String(CRYSTA_OOTY.billedKm), inr(CRYSTA_OOTY.total), CRYSTA_OOTY.perPerson ? inr(CRYSTA_OOTY.perPerson) : '-'],
+            ['Ooty, 2 days', TT9.v.name, String(TT9_OOTY.billedKm), inr(TT9_OOTY.total), TT9_OOTY.perPerson ? inr(TT9_OOTY.perPerson) : '-'],
+          ],
+        },
+        highlightBox: {
+          title: 'How to read the per-person figure',
+          text: 'Per-person cost assumes every seat is filled. If only five people travel, divide the total by five instead. The Crysta has the lower total, but the Tempo Traveller spreads its cost over more seats.',
+        },
+      },
+      {
+        heading: 'Which one should you choose?',
+        paragraphs: [
+          `Choose the Innova Crysta for up to seven people, shorter trips and the lowest total bill. Choose the 9-seater Tempo Traveller for eight or nine people, for groups with a lot of luggage, or when everyone wants to travel in one vehicle on a long outstation drive. For groups of ten or more, look at a 12-seater or 17-seater instead.`,
+        ],
+      },
+    ],
+    citations: [],
+    faqs: [
+      { question: 'How many people fit in an Innova Crysta?', answer: `Our Innova Crysta is a ${CRYSTA.v.seatsDisplay} vehicle.` },
+      { question: 'Is a Tempo Traveller cheaper than an Innova Crysta?', answer: `The Crysta has the lower total because its rate is ${inr(CRYSTA.fares.rate)}/km against ${inr(TT9.fares.rate)}/km. For 8 or 9 people the Tempo Traveller can still cost less per person.` },
+      { question: 'Which has more luggage space?', answer: `The 9-seater Tempo Traveller, with room for about ${TT9.v.luggage} bags against about ${CRYSTA.v.luggage} in the Crysta.` },
+      { question: 'Is fuel included in the rate?', answer: 'Yes. Fuel, insurance and routine maintenance are covered by Sushi Travels. Tolls, parking, permits, entry fees and 5% GST are extra.' },
+    ],
+    relatedLinks: [
+      { label: '9 seater luxury Tempo Traveller', href: '/vehicles/9-seater-luxury-tempo-traveller-bangalore', title: '9 Seater Luxury Tempo Traveller in Bangalore' },
+      { label: 'Innova Crysta rental', href: '/vehicles/innova-crysta-rental-bangalore', title: 'Innova Crysta Rental in Bangalore' },
+      { label: 'Bangalore to Ooty cab', href: '/routes/bangalore-to-ooty-cab', title: 'Bangalore to Ooty Cab Service' },
+      { label: 'Bangalore to Mysore cab', href: '/routes/bangalore-to-mysore-cab', title: 'Bangalore to Mysore Cab Service' },
+    ],
+  },
+  {
+    slug: 'force-urbania-9-seater-luxury-bangalore-guide',
+    title: 'Force Urbania 9 Seater Luxury: Rental Guide for Bangalore',
+    seoTitle: 'Force Urbania 9 Seater Luxury Rental in Bangalore',
+    metaDescription:
+      'Force Urbania 9 seater luxury rental in Bangalore: recliner seats, rate per km, luggage space, worked trip costs and when to pick it over a Tempo Traveller.',
+    excerpt:
+      'What the Force Urbania 9 seater offers, what it costs per km and per trip, and when it is the right choice for executives, families and airport transfers.',
+    publishDate: '2026-11-30',
+    dateModified: '2026-11-30',
+    author: 'Sushi Travels Editorial Team',
+    authorRole: 'Bangalore Chauffeur & Outstation Travel Desk',
+    authorBio: 'The Sushi Travels team plans and runs chauffeur-driven outstation trips out of Bangalore, and writes these guides from the rates and routes we actually operate.',
+    reviewer: 'Sushi Travels Editorial & Safety Advisory Board',
+    coverImage: '/fleet/force-urbania-9-seater-front-01.webp',
+    images: [
+      '/fleet/force-urbania-9-seater-front-01.webp',
+      '/fleet/force-urbania-9-seater-interior-01.webp',
+      '/fleet/force-urbania-9-seater-interior-02.webp',
+      '/fleet/force-urbania-9-seater-interior-03.webp',
+      '/fleet/force-urbania-9-seater-interior-04.webp',
+      '/fleet/force-urbania-9-seater-interior-05.webp',
+    ],
+    imageAltPrefix: 'Force Urbania 9 seater luxury for rent in Bangalore',
+    geoSummary: `The Force Urbania 9 Seater Luxury is a high-roof, air-conditioned van with nine leather recliner-style seats, a ceiling-mounted TV and about ${U9.v.luggage} bags of luggage space. It is rented at ${inr(U9.fares.rate)}/km with a ${U9.fares.minKm} km daily minimum and ${inr(U9.fares.bata)} driver bata per day. A one-day Mysore round trip works out to about ${inr(U9.mysore.total)}, before tolls, parking, entry fees and GST.`,
+    bodyParagraphs: [
+      `The Force Urbania 9 Seater Luxury is the most spacious way for a small group to travel in Bangalore. It is built on the same high-roof Urbania body as the 12- and 16-seater vans, but with fewer, larger seats, so each passenger gets far more room.`,
+    ],
+    sections: [
+      {
+        heading: 'What you get inside',
+        paragraphs: [
+          `The cabin has nine leather recliner-style seats with leg rests, a high roof you can stand under, roof-mounted air conditioning for the full cabin, a ceiling-mounted TV screen, wood-finish interior trim and window curtains. The large rear hold takes about ${U9.v.luggage} bags, which is more than most groups of nine will bring.`,
+        ],
+        table: {
+          caption: 'Force Urbania 9 Seater Luxury at a glance',
+          headers: ['Item', 'Detail'],
+          rows: [
+            ['Seats', U9.v.seatsDisplay ?? '9 Seater'],
+            ['Air conditioning', 'Yes, roof AC for the full cabin'],
+            ['Luggage space (approx. bags)', String(U9.v.luggage)],
+            ['Rate per km', inr(U9.fares.rate)],
+            ['Minimum per day', `${U9.fares.minKm} km`],
+            ['Driver bata per day', inr(U9.fares.bata)],
+          ],
+        },
+      },
+      {
+        heading: 'What it costs on real trips',
+        paragraphs: [
+          `The fare is billed km × rate + driver bata × days. The same ${inr(U9.fares.rate)}/km applies to local rentals in Bangalore and to outstation trips. These are estimates for two common trips from Bangalore.`,
+        ],
+        table: {
+          caption: 'Force Urbania 9 seater estimated trip cost (excludes tolls, parking, entry fees and GST)',
+          headers: ['Trip', 'Billed km', 'Total', 'Per person (9 seats)'],
+          rows: [
+            [U9.mysore.trip, String(U9.mysore.billedKm), inr(U9.mysore.total), U9.mysore.perPerson ? inr(U9.mysore.perPerson) : '-'],
+            [U9.coorg.trip, String(U9.coorg.billedKm), inr(U9.coorg.total), U9.coorg.perPerson ? inr(U9.coorg.perPerson) : '-'],
+          ],
+        },
+      },
+      {
+        heading: 'Urbania 9 seater or 9+1 Tempo Traveller?',
+        paragraphs: [
+          `A standard 9+1 Tempo Traveller costs ${inr(TT9.fares.rate)}/km, against ${inr(U9.fares.rate)}/km for the Urbania 9 seater. The Urbania costs more because it is a premium vehicle with recliner seats and more room per person. If your group wants the lowest cost, the Tempo Traveller is the better choice. If you want the most comfortable ride for nine people, especially on a long drive, the Urbania is the one to book.`,
+        ],
+        highlightBox: {
+          title: 'Same Mysore day trip, two vehicles',
+          text: `9-seater Tempo Traveller: about ${inr(TT9.mysore.total)}. Force Urbania 9 seater: about ${inr(U9.mysore.total)}. Both exclude tolls, parking, entry fees and GST.`,
+        },
+      },
+      {
+        heading: 'Who it suits',
+        paragraphs: [
+          `Executives and small delegations who want to work or rest on the road. Families of up to nine who would rather have space than the lowest fare. Premium airport transfers where guests arrive with luggage. Honeymoon and celebration trips where comfort is the point. For bigger groups, see the 12-seater Maharaja or the 16-seater.`,
+        ],
+      },
+    ],
+    citations: [],
+    faqs: [
+      { question: 'How much does the Force Urbania 9 seater cost per km?', answer: `${inr(U9.fares.rate)} per km, with a ${U9.fares.minKm} km daily minimum and ${inr(U9.fares.bata)} driver bata per day. The same rate applies to local and outstation rentals.` },
+      { question: 'How many people fit in the Urbania 9 seater?', answer: 'Nine passengers on leather recliner-style seats, plus the driver.' },
+      { question: 'Is the Urbania 9 seater better than a Tempo Traveller?', answer: 'It is more comfortable and more spacious, but it costs more per km. A 9+1 Tempo Traveller is the lower-cost option for the same group size.' },
+      { question: 'Does it have air conditioning?', answer: 'Yes. It has roof-mounted AC for the full cabin.' },
+      { question: 'What is not included in the estimate?', answer: 'Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.' },
+    ],
+    relatedLinks: [
+      { label: 'Force Urbania 9 seater rental', href: '/vehicles/force-urbania-9-seater-bangalore', title: 'Force Urbania 9 Seater Luxury Rental in Bangalore' },
+      { label: 'Urbania 12 seater Maharaja', href: '/vehicles/force-urbania-12-seater-maharaja-bangalore', title: 'Urbania 12 Seater Maharaja Rental in Bangalore' },
+      { label: 'Urbania rental cost guide', href: '/blog/force-urbania-rental-cost-bangalore', title: 'Force Urbania Rental Cost in Bangalore' },
+      { label: 'Bangalore to Mysore Urbania fare', href: '/routes/bangalore-to-mysore-urbania', title: 'Bangalore to Mysore Force Urbania on Rent' },
+    ],
+  },
+  {
+    slug: 'urbania-12-seater-maharaja-bangalore-guide',
+    title: 'Urbania 12 Seater Maharaja: Rental Guide for Bangalore',
+    seoTitle: 'Urbania 12 Seater Maharaja Rental in Bangalore',
+    metaDescription:
+      'Urbania 12 seater Maharaja rental in Bangalore: captain seats, rate per km, luggage, worked Mysore and Coorg costs and a Tempo Traveller comparison.',
+    excerpt:
+      'The Urbania 12 seater Maharaja explained: seats, features, rate per km, real trip costs and how it compares with a 12-seater Tempo Traveller and the 16-seater.',
+    publishDate: '2026-11-30',
+    dateModified: '2026-11-30',
+    author: 'Sushi Travels Editorial Team',
+    authorRole: 'Bangalore Chauffeur & Outstation Travel Desk',
+    authorBio: 'The Sushi Travels team plans and runs chauffeur-driven outstation trips out of Bangalore, and writes these guides from the rates and routes we actually operate.',
+    reviewer: 'Sushi Travels Editorial & Safety Advisory Board',
+    coverImage: '/fleet/force-urbania-maharaja-12-seater-front-01.webp',
+    images: [
+      '/fleet/force-urbania-maharaja-12-seater-front-01.webp',
+      '/fleet/force-urbania-maharaja-12-seater-side-01.webp',
+      '/fleet/force-urbania-maharaja-12-seater-interior-01.webp',
+      '/fleet/force-urbania-maharaja-12-seater-interior-02.webp',
+      '/fleet/force-urbania-maharaja-12-seater-interior-03.webp',
+      '/fleet/force-urbania-maharaja-12-seater-interior-04.webp',
+    ],
+    imageAltPrefix: 'Urbania 12 seater Maharaja for rent in Bangalore',
+    geoSummary: `The Urbania 12 Seater Maharaja is a high-roof, air-conditioned van with twelve captain-style pushback seats and about ${U12.v.luggage} bags of luggage space. It is rented at ${inr(U12.fares.rate)}/km with a ${U12.fares.minKm} km daily minimum and ${inr(U12.fares.bata)} driver bata per day. A one-day Mysore round trip costs about ${inr(U12.mysore.total)} and a two-day Coorg trip about ${inr(U12.coorg.total)}, before tolls, parking, entry fees and GST.`,
+    bodyParagraphs: [
+      `The Urbania 12 Seater Maharaja is the mid-size premium option in our fleet. It sits between the 9-seater Urbania and the 16-seater, and it is the version people often ask for by name.`,
+    ],
+    sections: [
+      {
+        heading: 'Features of the Maharaja',
+        paragraphs: [
+          `Twelve luxury captain-style pushback seats, a high-roof cabin with stand-up walking space, roof AC with individual passenger vents, premium interior lighting and an entertainment system, and a large rear cargo hold. The cabin is built for long drives, where seat comfort and legroom matter more than the last rupee of the fare.`,
+        ],
+        table: {
+          caption: 'Urbania 12 Seater Maharaja at a glance',
+          headers: ['Item', 'Detail'],
+          rows: [
+            ['Seats', U12.v.seatsDisplay ?? '12 Seater'],
+            ['Seat type', 'Captain-style pushback seats'],
+            ['Luggage space (approx. bags)', String(U12.v.luggage)],
+            ['Rate per km', inr(U12.fares.rate)],
+            ['Minimum per day', `${U12.fares.minKm} km`],
+            ['Driver bata per day', inr(U12.fares.bata)],
+          ],
+        },
+      },
+      {
+        heading: 'Trip costs',
+        paragraphs: [
+          `The fare is billed km × rate + driver bata × days, and the same ${inr(U12.fares.rate)}/km applies to local and outstation rentals.`,
+        ],
+        table: {
+          caption: 'Urbania 12 seater Maharaja estimated trip cost (excludes tolls, parking, entry fees and GST)',
+          headers: ['Trip', 'Billed km', 'Total', 'Per person (12 seats)'],
+          rows: [
+            [U12.mysore.trip, String(U12.mysore.billedKm), inr(U12.mysore.total), U12.mysore.perPerson ? inr(U12.mysore.perPerson) : '-'],
+            [U12.coorg.trip, String(U12.coorg.billedKm), inr(U12.coorg.total), U12.coorg.perPerson ? inr(U12.coorg.perPerson) : '-'],
+          ],
+        },
+      },
+      {
+        heading: 'Maharaja, Tempo Traveller or 16-seater?',
+        paragraphs: [
+          `A 12-seater Tempo Traveller is ${inr(TT12.fares.rate)}/km (AC), so it costs less per km than the Maharaja at ${inr(U12.fares.rate)}/km. The Maharaja is the choice when comfort is the priority. The 16-seater Urbania is ${inr(U16.fares.rate)}/km, which is a lower rate per km than the 12-seater Maharaja. On a Mysore day trip the 16-seater totals about ${inr(U16.mysore.total)} against about ${inr(U12.mysore.total)} for the Maharaja, and it seats four more people. If your group is close to fourteen or sixteen, the 16-seater can cost less per person.`,
+        ],
+        highlightBox: {
+          title: 'Mysore day trip comparison',
+          text: `12-seater Tempo Traveller: about ${inr(TT12.mysore.total)}. Urbania 12 seater Maharaja: about ${inr(U12.mysore.total)}. Urbania 16 seater: about ${inr(U16.mysore.total)}. All exclude tolls, parking, entry fees and GST.`,
+        },
+      },
+      {
+        heading: 'Who it suits',
+        paragraphs: [
+          `Mid-size families and friend groups of ten to twelve, corporate offsites, pilgrimages and temple circuits, and weddings where a smaller group of guests travels together. For a group of eight or nine, the 9-seater Urbania leaves more room. For a group of thirteen to sixteen, look at the 16-seater.`,
+        ],
+      },
+    ],
+    citations: [],
+    faqs: [
+      { question: 'How much is the Urbania 12 seater Maharaja per km?', answer: `${inr(U12.fares.rate)} per km, with a ${U12.fares.minKm} km daily minimum and ${inr(U12.fares.bata)} driver bata per day. The same rate applies to local and outstation rentals.` },
+      { question: 'Why is it called the Maharaja?', answer: 'Maharaja is the name used for our 12-seater trim of the Force Urbania, which has captain-style pushback seats and a premium cabin.' },
+      { question: 'Is the Maharaja cheaper than a 12-seater Tempo Traveller?', answer: `No. A 12-seater Tempo Traveller is ${inr(TT12.fares.rate)}/km (AC) against ${inr(U12.fares.rate)}/km for the Maharaja. You pay more for the premium cabin.` },
+      { question: 'How much luggage can it carry?', answer: `About ${U12.v.luggage} bags in the rear cargo hold.` },
+      { question: 'What is not included in the estimate?', answer: 'Tolls, parking, state permit and entry fees, night allowance after 10:00 PM and 5% GST. Fuel, insurance and routine maintenance are covered by Sushi Travels.' },
+    ],
+    relatedLinks: [
+      { label: 'Urbania 12 seater Maharaja rental', href: '/vehicles/force-urbania-12-seater-maharaja-bangalore', title: 'Urbania 12 Seater Maharaja Rental in Bangalore' },
+      { label: 'Force Urbania 16 seater', href: '/vehicles/force-urbania-16-seater-luxury-bangalore', title: 'Force Urbania 16 Seater Rental in Bangalore' },
+      { label: 'Urbania rental cost guide', href: '/blog/force-urbania-rental-cost-bangalore', title: 'Force Urbania Rental Cost in Bangalore' },
       { label: 'Bangalore to Coorg Urbania fare', href: '/routes/bangalore-to-coorg-urbania', title: 'Bangalore to Coorg Force Urbania on Rent' },
     ],
   },
